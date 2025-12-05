@@ -1,0 +1,25 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjkxNTIsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMmVmNzkwRGQ3OTkzQTM1ZkQ4NDdDMDUzRURkQUU5NDBEMDU1NTk2In0",
+    "payload": "eyJkb21haW4iOiJhYnN0cmFjdC1haS1zdWl0ZS5jb20ifQ",
+    "signature": "MHgxMGQwZGU4ZGYwZDUwZTdmMGIxN2YxMTU2NDI1MjRmZTY0MTUyZGU4ZGU1MWU0MThiYjU4ZjVmZmQxYjRjNDBiNGVlZTRhNDcwNmVmNjhlMzQ0ZGQ5MDBkYmQyMmNlMmVlZGY5ZGQ0N2JlNWRmNzMwYzUxNjE4OWVjZDJjY2Y0MDFj"
+  },
+  "frame": {
+    "version": "1",
+    "name": "Abstract AI Financial Suite",
+    "homeUrl": "https://abstract-ai-suite.com",
+    "iconUrl": "https://abstract-ai-suite.com/icon.png",
+    "splashImageUrl": "https://abstract-ai-suite.com/splash.png",
+    "splashBackgroundColor": "#1a2332",
+    "webhookUrl": "https://abstract-ai-suite.com/api/webhook",
+    "subtitle": "AI-powered passive income",
+    "description": "Automated AI-driven financial strategies and decentralized science contributions for passive income generation on Abstract Testnet.",
+    "primaryCategory": "finance",
+    "tags": ["ai", "trading", "desci", "defi", "abstract"],
+    "heroImageUrl": "https://abstract-ai-suite.com/hero.png",
+    "tagline": "Automated, intelligent financial tools for passive income",
+    "ogTitle": "Abstract AI Financial Suite",
+    "ogDescription": "AI-powered trading bots and DeSci contributions on Abstract Testnet",
+    "ogImageUrl": "https://abstract-ai-suite.com/og.png"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Abstract AI Financial Suite",
+  "description": "Abstract AI Financial Suite is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://675fa2d6-5c69-4134-b67e-14bd8c5294e6.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Abstract AI Financial Suite",
+      "description": "Abstract AI Financial Suite is a Base Mini App built with Zara.",
+      "url": "https://675fa2d6-5c69-4134-b67e-14bd8c5294e6.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
